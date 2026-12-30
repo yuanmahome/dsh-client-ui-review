@@ -1,4 +1,10 @@
-# v1.1.4
+# v1.1.5
+
+- Fix `workspace not allowed` after upgrading dsh: resolve registered directory resources through workspace environments, while retaining legacy workspace paths.
+- Read the live registry on every request so resource changes and workspace removal take effect immediately.
+- Preserve access checks: ignore file resources, unreferenced environments and stale disk registrations when the live registry is available.
+
+## Previous: v1.1.4
 
 - Remove the commit model dropdown and model-list retry button from the commit action bar.
 - AI draft follows the application's current default model and keeps UI-language-aware commit messages.
